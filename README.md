@@ -153,6 +153,32 @@ but solve a real problem and can eventually become useful products.
   >
 </p>
 
+### 🧠 AI Tools & Assistants
+
+<p>
+  <img
+  src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/openai.png"
+  width="48"
+  height="48"
+  alt="OpenAI Codex"
+  title="OpenAI Codex"
+  >
+  <img
+    src="https://cdn.simpleicons.org/claude/D97757"
+    width="48"
+    height="48"
+    alt="Claude Code"
+    title="Claude Code"
+  >
+  <img
+    src="https://img.icons8.com/fluency/48/microsoft-copilot.png"
+    width="48"
+    height="48"
+    alt="Microsoft Copilot"
+    title="Microsoft Copilot"
+  >
+</p>
+
 ### ⚙️ Backend & Data
 
 <p>
